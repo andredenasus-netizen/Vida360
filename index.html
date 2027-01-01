@@ -22,17 +22,52 @@
 
   <main>
 
-    <section class="welcome" id="inicio">
-      <h2>Bem-vindo ao VIDA 360!</h2>
-      <p>
-        Organize sua vida. Construa seu futuro.
-        Desenvolva seus hábitos, conquiste seus objetivos
-        e evolua todos os dias.
-      </p>
-      <a class="action" href="#planejamento">
-        Começar minha evolução
-      </a>
-    </section>
+    
+<section class="content-section" id="planejamento">
+
+  <h2>🚀 Meu planejamento diário</h2>
+
+  <p>Organize seu dia e acompanhe sua evolução.</p>
+
+  <form id="tarefa-form">
+
+    <label for="tarefa-nome">Nome da atividade:</label>
+    <input
+      type="text"
+      id="tarefa-nome"
+      placeholder="Ex: Fazer exercícios"
+      required
+    >
+
+    <label for="tarefa-horario">Horário:</label>
+    <input
+      type="time"
+      id="tarefa-horario"
+      required
+    >
+
+    <button class="action" type="submit">
+      ➕ Adicionar atividade
+    </button>
+
+  </form>
+
+  <h3>📋 Minhas atividades</h3>
+
+  <div id="lista-tarefas">
+    <p>Nenhuma atividade cadastrada.</p>
+  </div>
+
+  <h3>📊 Meu progresso diário</h3>
+
+  <div class="progresso-container">
+    <div id="barra-progresso"></div>
+  </div>
+
+  <p id="texto-progresso">0% concluído</p>
+
+</section>
+
 
     <h2 class="section-title">Meu painel</h2>
 
