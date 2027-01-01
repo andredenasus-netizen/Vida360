@@ -1,174 +1,89 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#101827">
+VIDA 360 👤 Meu perfil
+SEU DESENVOLVIMENTO COMEÇA AQUI
+Construa uma vida mais organizada e equilibrada.
+Planeje sua rotina, cuide do seu dinheiro, acompanhe suas metas e evolua um dia de cada vez.
 
-  <title>VIDA 360 | Desenvolvimento pessoal</title>
+Começar minha evolução
+VISÃO GERAL
+Meu painel
+Suas principais áreas em um só lugar.
 
-  <meta name="description" content="Organize sua vida, conquiste seus objetivos e evolua todos os dias.">
+💰
+Financeiro
+Registre receitas e despesas.
 
-  <link rel="stylesheet" href="style.css">
-  <script src="script.js" defer></script>
-</head>
+📅
+Minha rotina
+Organize tarefas e horários.
 
-<body>
+🎯
+Meus objetivos
+Defina metas e acompanhe avanços.
 
-  <header>
-    <h1>VIDA 360</h1>
-    <a href="#perfil">👤 Meu perfil</a>
-  </header>
+📚
+Conhecimento
+Registre seus estudos e aprendizados.
 
-  <main>
+SOBRE VOCÊ
+👤 Meu perfil
+Personalize seu espaço e registre o que deseja conquistar.
 
-    
-<section class="content-section" id="planejamento">
+Seu nome
+Digite seu nome
+ Sua idade
+Sua idade
+ Sua profissão
+Sua profissão
+ Seu principal objetivo
+O que deseja conquistar?
 
-  <h2>🚀 Meu planejamento diário</h2>
+Salvar meu perfil
+ORGANIZAÇÃO DIÁRIA
+🚀 Meu planejamento
+Adicione atividades, escolha horários e marque o que concluir.
 
-  <p>Organize seu dia e acompanhe sua evolução.</p>
+Nome da atividade
+Ex.: Fazer exercícios
+ Data
+dd/mm/aaaa
+ Horário
+--:--
+＋ Adicionar atividade
+Meu progresso diário0% concluído
+Minhas atividades
+Visualizar
+Hoje
+DIREÇÃO E FOCO
+🎯 Meus objetivos
+Transforme uma intenção em uma meta que você possa acompanhar.
 
-  <form id="tarefa-form">
+Novo objetivo 
+Ex.: Economizar para um curso
+ Adicionar
+CONTROLE DO DINHEIRO
+💰 Planejamento financeiro
+Registre movimentações para ter uma visão simples do seu saldo.
 
-    <label for="tarefa-nome">Nome da atividade:</label>
-    <input
-      type="text"
-      id="tarefa-nome"
-      placeholder="Ex: Fazer exercícios"
-      required
-    >
+ReceitasR$ 0,00
+DespesasR$ 0,00
+SaldoR$ 0,00
+Descrição
+Ex.: Salário ou mercado
+ Valor (R$)
+0,00
+ Tipo
+Despesa
+Registrar movimentação
+APRENDIZADO CONTÍNUO
+📚 Conhecimento
+Anote assuntos que deseja estudar e marque quando avançar.
 
-    <label for="tarefa-horario">Horário:</label>
-    <input
-      type="time"
-      id="tarefa-horario"
-      required
-    >
+Assunto para estudar 
+Ex.: Inglês, programação...
+ Adicionar
+“Seu futuro começa com as escolhas de hoje.”
 
-    <button class="action" type="submit">
-      ➕ Adicionar atividade
-    </button>
+Um dia de cada vez. Uma evolução de cada vez.
+Seus registros ficam armazenados neste navegador e dispositivo. Eles não são sincronizados automaticamente com outros aparelhos.
 
-  </form>
-
-  <h3>📋 Minhas atividades</h3>
-
-  <div id="lista-tarefas">
-    <p>Nenhuma atividade cadastrada.</p>
-  </div>
-
-  <h3>📊 Meu progresso diário</h3>
-
-  <div class="progresso-container">
-    <div id="barra-progresso"></div>
-  </div>
-
-  <p id="texto-progresso">0% concluído</p>
-
-</section>
-
-
-    <h2 class="section-title">Meu painel</h2>
-
-    <div class="grid">
-
-      <a class="card" href="#financeiro">
-        <strong>💰 Financeiro</strong>
-        <p>Organize seu dinheiro e suas despesas.</p>
-      </a>
-
-      <a class="card" href="#rotina">
-        <strong>📅 Minha rotina</strong>
-        <p>Organize seus horários e atividades.</p>
-      </a>
-
-      <a class="card" href="#objetivos">
-        <strong>🎯 Meus objetivos</strong>
-        <p>Defina metas e acompanhe seu progresso.</p>
-      </a>
-
-      <a class="card" href="#conhecimento">
-        <strong>📚 Conhecimento</strong>
-        <p>Aprenda, estude e desenvolva habilidades.</p>
-      </a>
-
-    </div>
-
-   <section class="content-section" id="perfil">
-  <h2>👤 Meu perfil</h2>
-
-  <p>Vamos conhecer você melhor!</p>
-
-  <form id="perfil-form">
-
-    <label for="nome">Seu nome:</label>
-    <input type="text" id="nome" placeholder="Digite seu nome" required>
-
-    <label for="idade">Sua idade:</label>
-    <input type="number" id="idade" placeholder="Sua idade">
-
-    <label for="profissao">Sua profissão:</label>
-    <input type="text" id="profissao" placeholder="Sua profissão">
-
-    <label for="objetivo">Seu principal objetivo:</label>
-    <textarea id="objetivo" placeholder="O que deseja conquistar?"></textarea>
-
-    <button class="action" type="submit">
-      Salvar meu perfil
-    </button>
-
-  </form>
-
-  <p id="mensagem-perfil"></p>
-</section>
-
-    <section class="content-section" id="financeiro">
-      <h2>💰 Planejamento financeiro</h2>
-      <p>Organize suas receitas, despesas, economias e objetivos financeiros.</p>
-      <a class="action" href="#planejamento">Organizar finanças</a>
-    </section>
-
-    <section class="content-section" id="rotina">
-      <h2>📅 Minha rotina</h2>
-      <p>Planeje seu dia, distribua suas tarefas e desenvolva bons hábitos.</p>
-      <a class="action" href="#planejamento">Organizar rotina</a>
-    </section>
-
-    <section class="content-section" id="objetivos">
-      <h2>🎯 Meus objetivos</h2>
-      <p>Transforme seus sonhos em metas e avance um passo de cada vez.</p>
-      <a class="action" href="#planejamento">Planejar objetivos</a>
-    </section>
-
-    <section class="content-section" id="conhecimento">
-      <h2>📚 Conhecimento</h2>
-      <p>Invista no aprendizado e no seu crescimento pessoal e profissional.</p>
-      <a class="action" href="#planejamento">Começar a aprender</a>
-    </section>
-
-    <section class="content-section" id="planejamento">
-      <h2>🚀 Meu desenvolvimento</h2>
-      <p>
-        O VIDA 360 reúne diferentes áreas da vida em um único
-        espaço para ajudar você a conhecer, analisar,
-        planejar e evoluir.
-      </p>
-    </section>
-
-    <div class="motivation">
-      <p>Seu futuro começa com as escolhas de hoje.</p>
-      <p>Um dia de cada vez. Uma evolução de cada vez.</p>
-    </div>
-
-  </main>
-
-  <nav>
-    <a href="#inicio">🏠<br>Início</a>
-    <a href="#planejamento">📋<br>Planejamento</a>
-    <a href="#objetivos">🎯<br>Objetivos</a>
-    <a href="#perfil">👤<br>Perfil</a>
-  </nav>
-
-</body>
-</html>
+🏠Início 📋Rotina 🎯Metas 👤Perfil
