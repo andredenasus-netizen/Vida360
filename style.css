@@ -1,0 +1,168 @@
+
+:root {
+  --background: #101827;
+  --surface: #1b293b;
+  --primary: #19c68b;
+  --text: #ffffff;
+  --secondary: #aab8c8;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: var(--background);
+  color: var(--text);
+  min-height: 100vh;
+  padding-bottom: 90px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 6%;
+  background: var(--surface);
+}
+
+.logo {
+  font-size: 23px;
+  font-weight: bold;
+}
+
+.logo span {
+  color: var(--primary);
+}
+
+.profile {
+  color: var(--secondary);
+  font-size: 13px;
+}
+
+.container {
+  max-width: 1000px;
+  margin: auto;
+  padding: 25px 6%;
+}
+
+.welcome {
+  padding: 35px 25px;
+  background: linear-gradient(135deg, #1b3945, #1b293b);
+  border-radius: 20px;
+  margin-bottom: 35px;
+}
+
+.subtitle {
+  color: var(--primary);
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  margin-bottom: 15px;
+}
+
+.welcome h1 {
+  font-size: clamp(27px, 6vw, 42px);
+  line-height: 1.2;
+  margin-bottom: 15px;
+}
+
+.welcome p:last-child,
+.card p,
+.motivation p {
+  color: var(--secondary);
+  line-height: 1.6;
+}
+
+.section h2 {
+  font-size: 22px;
+  margin-bottom: 20px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+.card {
+  background: var(--surface);
+  padding: 20px;
+  border: 1px solid #304156;
+  border-radius: 16px;
+}
+
+.card-icon {
+  font-size: 29px;
+  margin-bottom: 14px;
+}
+
+.card h3 {
+  font-size: 16px;
+  margin-bottom: 9px;
+}
+
+.card p {
+  font-size: 13px;
+  min-height: 40px;
+}
+
+.card button {
+  margin-top: 15px;
+  width: 100%;
+  padding: 11px;
+  background: var(--primary);
+  color: #10251f;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.motivation {
+  margin-top: 30px;
+  padding: 25px;
+  background: var(--surface);
+  border-radius: 16px;
+  border-left: 4px solid var(--primary);
+}
+
+.motivation h2 {
+  font-size: 19px;
+  margin-bottom: 10px;
+}
+
+.motivation p {
+  font-size: 14px;
+}
+
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+  padding: 18px 5px;
+  background: #182638;
+  border-top: 1px solid #304156;
+}
+
+.bottom-nav a {
+  color: var(--secondary);
+  text-decoration: none;
+  font-size: 11px;
+}
+
+@media (max-width: 420px) {
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .welcome {
+    padding: 28px 20px;
+  }
+}
