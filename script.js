@@ -64,4 +64,4 @@ function abrirInicio() {
     top: 0,
     behavior: "smooth"
   });
-}
+} 
