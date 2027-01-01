@@ -6,11 +6,265 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#101827">
 
-  <title>VIDA 360</title>
+  <title>VIDA 360 | Desenvolvimento pessoal</title>
 
   <meta name="description" content="Organize sua vida, conquiste seus objetivos e evolua todos os dias.">
 
   <link rel="stylesheet" href="style.css">
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #101827;
+      color: #ffffff;
+    }
+
+    header {
+      padding: 22px 18px;
+      background: #172438;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 {
+      margin: 0;
+      color: #35d399;
+      font-size: 25px;
+    }
+
+    header a {
+      color: white;
+      text-decoration: none;
+    }
+
+    main {
+      max-width: 750px;
+      margin: auto;
+      padding: 20px 16px 100px;
+    }
+
+    .welcome {
+      padding: 24px 18px;
+      background: #1d3048;
+      border-radius: 16px;
+      margin-bottom: 25px;
+    }
+
+    .welcome h2 {
+      margin-top: 0;
+      font-size: 25px;
+    }
+
+    .welcome p {
+      color: #cbd5e1;
+      line-height: 1.6;
+    }
+
+    .section-title {
+      margin: 25px 0 15px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 13px;
+    }
+
+    .card {
+      display: block;
+      background: #1d3048;
+      padding: 19px 14px;
+      border-radius: 14px;
+      text-decoration: none;
+      color: white;
+      border: 1px solid #30445e;
+    }
+
+    .card strong {
+      display: block;
+      margin-bottom: 9px;
+      color: #35d399;
+      font-size: 16px;
+    }
+
+    .card p {
+      color: #cbd5e1;
+      font-size: 13px;
+      line-height: 1.5;
+      margin-bottom: 0;
+    }
+
+    .content-section {
+      background: #1d3048;
+      padding: 20px;
+      border-radius: 14px;
+      margin-top: 22px;
+      scroll-margin-top: 20px;
+    }
+
+    .content-section p {
+      color: #cbd5e1;
+      line-height: 1.6;
+    }
+
+    .action {
+      display: inline-block;
+      background: #35d399;
+      color: #101827;
+      padding: 12px 17px;
+      border-radius: 9px;
+      text-decoration: none;
+      font-weight: bold;
+      margin-top: 8px;
+    }
+
+    .motivation {
+      text-align: center;
+      padding: 25px 12px;
+      color: #35d399;
+      font-weight: bold;
+    }
+
+    nav {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: #172438;
+      display: flex;
+      justify-content: space-around;
+      padding: 15px 5px;
+      border-top: 1px solid #30445e;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-size: 12px;
+      text-align: center;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    @media (max-width: 360px) {
+      .grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
 </head>
 
 <body>
+
+  <header>
+    <h1>VIDA 360</h1>
+    <a href="#perfil">👤 Meu perfil</a>
+  </header>
+
+  <main>
+
+    <section class="welcome" id="inicio">
+      <h2>Bem-vindo ao VIDA 360!</h2>
+
+      <p>
+        Organize sua vida. Construa seu futuro.
+        Desenvolva seus hábitos, conquiste seus objetivos
+        e evolua todos os dias.
+      </p>
+
+      <a class="action" href="#planejamento">
+        Começar minha evolução
+      </a>
+    </section>
+
+    <h2 class="section-title">Meu painel</h2>
+
+    <div class="grid">
+
+      <a class="card" href="#financeiro">
+        <strong>💰 Financeiro</strong>
+        <p>Organize seu dinheiro e suas despesas.</p>
+      </a>
+
+      <a class="card" href="#rotina">
+        <strong>📅 Minha rotina</strong>
+        <p>Organize seus horários e atividades.</p>
+      </a>
+
+      <a class="card" href="#objetivos">
+        <strong>🎯 Meus objetivos</strong>
+        <p>Defina metas e acompanhe seu progresso.</p>
+      </a>
+
+      <a class="card" href="#conhecimento">
+        <strong>📚 Conhecimento</strong>
+        <p>Aprenda, estude e desenvolva habilidades.</p>
+      </a>
+
+    </div>
+
+    <section class="content-section" id="perfil">
+      <h2>👤 Meu perfil</h2>
+      <p>Conheça seus pontos fortes e organize seu desenvolvimento pessoal.</p>
+      <a class="action" href="#planejamento">Meu planejamento</a>
+    </section>
+
+    <section class="content-section" id="financeiro">
+      <h2>💰 Planejamento financeiro</h2>
+      <p>Organize suas receitas, despesas, economias e objetivos financeiros.</p>
+      <a class="action" href="#planejamento">Organizar finanças</a>
+    </section>
+
+    <section class="content-section" id="rotina">
+      <h2>📅 Minha rotina</h2>
+      <p>Planeje seu dia, distribua suas tarefas e desenvolva bons hábitos.</p>
+      <a class="action" href="#planejamento">Organizar rotina</a>
+    </section>
+
+    <section class="content-section" id="objetivos">
+      <h2>🎯 Meus objetivos</h2>
+      <p>Transforme seus sonhos em metas e avance um passo de cada vez.</p>
+      <a class="action" href="#planejamento">Planejar objetivos</a>
+    </section>
+
+    <section class="content-section" id="conhecimento">
+      <h2>📚 Conhecimento</h2>
+      <p>Invista no aprendizado e no seu crescimento pessoal e profissional.</p>
+      <a class="action" href="#planejamento">Começar a aprender</a>
+    </section>
+
+    <section class="content-section" id="planejamento">
+      <h2>🚀 Meu desenvolvimento</h2>
+      <p>
+        O VIDA 360 reúne diferentes áreas da vida em um único
+        espaço para ajudar você a conhecer, analisar,
+        planejar e evoluir.
+      </p>
+    </section>
+
+    <div class="motivation">
+      <p>Seu futuro começa com as escolhas de hoje.</p>
+      <p>Um dia de cada vez. Uma evolução de cada vez.</p>
+    </div>
+
+  </main>
+
+  <nav>
+    <a href="#inicio">🏠<br>Início</a>
+    <a href="#planejamento">📋<br>Planejamento</a>
+    <a href="#objetivos">🎯<br>Objetivos</a>
+    <a href="#perfil">👤<br>Perfil</a>
+  </nav>
+
+  <script src="script.js" defer></script>
+
+</body>
+</html>
