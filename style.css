@@ -1,168 +1,186 @@
 
 :root {
   --background: #101827;
-  --surface: #1b293b;
-  --primary: #19c68b;
+  --surface: #1d3048;
+  --primary: #35d399;
   --text: #ffffff;
-  --secondary: #aab8c8;
+  --secondary: #cbd5e1;
 }
 
 * {
-  margin: 0;
-  padding: 0;
   box-sizing: border-box;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 body {
+  margin: 0;
   font-family: Arial, sans-serif;
   background: var(--background);
   color: var(--text);
-  min-height: 100vh;
   padding-bottom: 90px;
 }
 
-.header {
+header {
+  padding: 22px 18px;
+  background: #172438;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 22px 6%;
-  background: var(--surface);
 }
 
-.logo {
-  font-size: 23px;
-  font-weight: bold;
-}
-
-.logo span {
+header h1 {
+  margin: 0;
   color: var(--primary);
+  font-size: 25px;
 }
 
-.profile {
-  color: var(--secondary);
-  font-size: 13px;
+header a {
+  color: white;
+  text-decoration: none;
 }
 
-.container {
-  max-width: 1000px;
+main {
+  max-width: 750px;
   margin: auto;
-  padding: 25px 6%;
+  padding: 20px 16px 100px;
 }
 
 .welcome {
-  padding: 35px 25px;
-  background: linear-gradient(135deg, #1b3945, #1b293b);
-  border-radius: 20px;
-  margin-bottom: 35px;
+  padding: 24px 18px;
+  background: var(--surface);
+  border-radius: 16px;
+  margin-bottom: 25px;
 }
 
-.subtitle {
-  color: var(--primary);
-  font-size: 11px;
-  font-weight: bold;
-  letter-spacing: 2px;
-  margin-bottom: 15px;
+.welcome h2 {
+  margin-top: 0;
+  font-size: 25px;
 }
 
-.welcome h1 {
-  font-size: clamp(27px, 6vw, 42px);
-  line-height: 1.2;
-  margin-bottom: 15px;
-}
-
-.welcome p:last-child,
-.card p,
-.motivation p {
+.welcome p,
+.content-section p {
   color: var(--secondary);
   line-height: 1.6;
 }
 
-.section h2 {
-  font-size: 22px;
-  margin-bottom: 20px;
+.section-title {
+  margin: 25px 0 15px;
 }
 
-.cards {
+.grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  gap: 15px;
+  gap: 13px;
 }
 
 .card {
+  display: block;
   background: var(--surface);
-  padding: 20px;
-  border: 1px solid #304156;
-  border-radius: 16px;
+  padding: 19px 14px;
+  border-radius: 14px;
+  text-decoration: none;
+  color: white;
+  border: 1px solid #30445e;
 }
 
-.card-icon {
-  font-size: 29px;
-  margin-bottom: 14px;
-}
-
-.card h3 {
-  font-size: 16px;
+.card strong {
+  display: block;
   margin-bottom: 9px;
+  color: var(--primary);
+  font-size: 16px;
 }
 
 .card p {
+  color: var(--secondary);
   font-size: 13px;
-  min-height: 40px;
+  line-height: 1.5;
+  margin-bottom: 0;
 }
 
-.card button {
-  margin-top: 15px;
-  width: 100%;
-  padding: 11px;
+.content-section {
+  background: var(--surface);
+  padding: 20px;
+  border-radius: 14px;
+  margin-top: 22px;
+  scroll-margin-top: 20px;
+}
+
+.action {
+  display: inline-block;
   background: var(--primary);
-  color: #10251f;
-  border: none;
-  border-radius: 8px;
+  color: #101827;
+  padding: 12px 17px;
+  border-radius: 9px;
+  text-decoration: none;
   font-weight: bold;
+  margin-top: 8px;
+  border: none;
   cursor: pointer;
 }
 
+#perfil-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+#perfil-form label {
+  margin-top: 10px;
+  color: var(--secondary);
+}
+
+#perfil-form input,
+#perfil-form textarea {
+  width: 100%;
+  padding: 13px;
+  border-radius: 9px;
+  border: 1px solid #30445e;
+  background: #101827;
+  color: white;
+  font-size: 15px;
+}
+
+#perfil-form textarea {
+  min-height: 90px;
+  resize: vertical;
+}
+
+#perfil-form .action {
+  align-self: flex-start;
+}
+
 .motivation {
-  margin-top: 30px;
-  padding: 25px;
-  background: var(--surface);
-  border-radius: 16px;
-  border-left: 4px solid var(--primary);
+  text-align: center;
+  padding: 25px 12px;
+  color: var(--primary);
+  font-weight: bold;
 }
 
-.motivation h2 {
-  font-size: 19px;
-  margin-bottom: 10px;
-}
-
-.motivation p {
-  font-size: 14px;
-}
-
-.bottom-nav {
+nav {
   position: fixed;
   bottom: 0;
   left: 0;
-  width: 100%;
+  right: 0;
+  background: #172438;
   display: flex;
   justify-content: space-around;
-  padding: 18px 5px;
-  background: #182638;
-  border-top: 1px solid #304156;
+  padding: 15px 5px;
+  border-top: 1px solid #30445e;
+  z-index: 100;
 }
 
-.bottom-nav a {
-  color: var(--secondary);
+nav a {
+  color: white;
   text-decoration: none;
-  font-size: 11px;
+  font-size: 12px;
+  text-align: center;
 }
 
-@media (max-width: 420px) {
-  .cards {
+@media (max-width: 360px) {
+  .grid {
     grid-template-columns: 1fr;
-  }
-
-  .welcome {
-    padding: 28px 20px;
   }
 }
