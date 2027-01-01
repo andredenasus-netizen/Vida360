@@ -1,0 +1,230 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f4f7f5">
+  <meta name="description" content="VIDA 360: sua rotina, metas e evolução em um só lugar.">
+  <title>VIDA 360 — Sua evolução, no seu ritmo</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#inicio">vida<span>360</span><i>.</i></a>
+    <div class="top-actions">
+      <button id="theme-toggle" class="icon-button" type="button">☾</button>
+      <a class="avatar" href="#perfil">🙂</a>
+    </div>
+  </header>
+
+  <main class="app-shell">
+
+    <section class="page active" id="inicio">
+      <div class="greeting">
+        <p class="eyebrow" id="data-hoje">SEU ESPAÇO, SEU RITMO</p>
+        <h1>Olá<span id="nome-boas-vindas"></span> 👋</h1>
+        <p class="subheading">Um passo de cada vez. O que você quer fazer hoje?</p>
+      </div>
+
+      <article class="hero-card">
+        <div class="hero-copy">
+          <span class="pill">FOCO DE HOJE</span>
+          <h2>Seu dia não precisa ser perfeito. Só precisa começar.</h2>
+          <p>Escolha uma prioridade e avance no seu ritmo.</p>
+          <a class="button button-light" href="#rotina">Ver meu dia →</a>
+        </div>
+        <div class="hero-orbit"><span>✦</span><b>360</b></div>
+      </article>
+
+      <section class="section-block">
+        <p class="eyebrow">SEU UNIVERSO</p>
+        <h2>O que vamos cuidar?</h2>
+        <div class="feature-grid">
+          <a class="feature-card feature-routine" href="#rotina">
+            <span class="feature-icon">☀️</span>
+            <span><strong>Minha rotina</strong><small>Organize seu dia</small></span><b>↗</b>
+          </a>
+          <a class="feature-card feature-goals" href="#metas">
+            <span class="feature-icon">🎯</span>
+            <span><strong>Meus objetivos</strong><small>Vá mais longe</small></span><b>↗</b>
+          </a>
+          <a class="feature-card feature-money" href="#dinheiro">
+            <span class="feature-icon">💸</span>
+            <span><strong>Meu dinheiro</strong><small>Cuide das finanças</small></span><b>↗</b>
+          </a>
+          <a class="feature-card feature-learn" href="#aprendizado">
+            <span class="feature-icon">🧠</span>
+            <span><strong>Aprendizado</strong><small>Descubra algo novo</small></span><b>↗</b>
+          </a>
+        </div>
+      </section>
+
+      <section class="today-card">
+        <div>
+          <p class="eyebrow">PEQUENAS CONQUISTAS</p>
+          <h2>Seu progresso de hoje</h2>
+          <p id="resumo-hoje">Vamos começar com uma pequena tarefa?</p>
+        </div>
+        <div class="today-progress">
+          <strong id="home-percent">0%</strong>
+          <span>concluído</span>
+        </div>
+      </section>
+    </section>
+
+    <section class="page" id="rotina">
+      <div class="page-heading">
+        <p class="eyebrow">UM DIA DE CADA VEZ</p>
+        <h1>Minha rotina ☀️</h1>
+        <p class="subheading">Tire as ideias da cabeça e coloque seu dia em movimento.</p>
+      </div>
+
+      <article class="panel">
+        <h2>Adicionar atividade</h2>
+        <form id="tarefa-form" class="stack-form">
+          <label>O que você precisa fazer?
+            <input id="tarefa-nome" type="text" placeholder="Ex.: Estudar por 30 minutos" maxlength="120" required>
+          </label>
+          <div class="two-fields">
+            <label>Dia<input id="tarefa-data" type="date" required></label>
+            <label>Horário<input id="tarefa-horario" type="time" required></label>
+          </div>
+          <button class="button button-primary" type="submit">＋ Adicionar à rotina</button>
+        </form>
+      </article>
+
+      <div class="list-heading">
+        <h2>Suas atividades</h2>
+        <select id="filtro-tarefas" aria-label="Filtrar atividades">
+          <option value="hoje">Hoje</option>
+          <option value="todas">Todas</option>
+          <option value="pendentes">Pendentes</option>
+          <option value="concluidas">Concluídas</option>
+        </select>
+      </div>
+
+      <div class="progress-card">
+        <div class="progress-top">
+          <strong>Seu ritmo de hoje</strong>
+          <span id="texto-progresso">0 de 0 concluídas</span>
+        </div>
+        <div class="progress-track">
+          <div id="barra-progresso" class="progress-bar"></div>
+        </div>
+      </div>
+      <div id="lista-tarefas" class="item-list" aria-live="polite"></div>
+    </section>
+
+    <section class="page" id="metas">
+      <div class="page-heading">
+        <p class="eyebrow">OLHE PARA FRENTE</p>
+        <h1>Meus objetivos 🎯</h1>
+        <p class="subheading">Toda conquista começa com uma intenção.</p>
+      </div>
+      <article class="panel">
+        <h2>Qual é sua próxima meta?</h2>
+        <form id="objetivo-form" class="add-row">
+          <label class="sr-only" for="novo-objetivo">Descreva seu objetivo</label>
+          <input id="novo-objetivo" type="text" placeholder="Ex.: Fazer um curso novo" maxlength="160" required>
+          <button class="button button-primary" type="submit">Adicionar</button>
+        </form>
+      </article>
+      <div class="list-heading"><h2>Minha lista de metas</h2></div>
+      <div id="lista-objetivos" class="item-list"></div>
+    </section>
+
+    <section class="page" id="dinheiro">
+      <div class="page-heading">
+        <p class="eyebrow">CUIDE DO QUE É SEU</p>
+        <h1>Meu dinheiro 💸</h1>
+        <p class="subheading">Entenda para onde seu dinheiro está indo.</p>
+      </div>
+
+      <div class="money-grid">
+        <article class="money-card income"><span>Entradas</span><strong id="total-receitas">R$ 0,00</strong></article>
+        <article class="money-card expense"><span>Saídas</span><strong id="total-despesas">R$ 0,00</strong></article>
+        <article class="money-card balance"><span>Saldo registrado</span><strong id="saldo-financeiro">R$ 0,00</strong></article>
+      </div>
+
+      <article class="panel">
+        <h2>Registrar movimentação</h2>
+        <form id="financeiro-form" class="stack-form">
+          <label>Descrição
+            <input id="mov-descricao" type="text" placeholder="Ex.: Pagamento, transporte..." maxlength="120" required>
+          </label>
+          <div class="two-fields">
+            <label>Valor em reais
+              <input id="mov-valor" type="number" min="0.01" step="0.01" placeholder="0,00" required>
+            </label>
+            <label>Tipo
+              <select id="mov-tipo">
+                <option value="despesa">Saída</option>
+                <option value="receita">Entrada</option>
+              </select>
+            </label>
+          </div>
+          <button class="button button-primary" type="submit">Salvar movimentação</button>
+        </form>
+      </article>
+      <div class="list-heading"><h2>Movimentações</h2></div>
+      <div id="lista-movimentacoes" class="item-list"></div>
+    </section>
+
+    <section class="page" id="aprendizado">
+      <div class="page-heading">
+        <p class="eyebrow">CURIOSIDADE É PODER</p>
+        <h1>Aprendizado 🧠</h1>
+        <p class="subheading">Guarde aqui os assuntos que quer explorar.</p>
+      </div>
+      <article class="panel">
+        <h2>O que você quer aprender?</h2>
+        <form id="estudo-form" class="add-row">
+          <label class="sr-only" for="novo-estudo">Assunto para aprender</label>
+          <input id="novo-estudo" type="text" placeholder="Ex.: Inglês, design, programação..." maxlength="140" required>
+          <button class="button button-primary" type="submit">Adicionar</button>
+        </form>
+      </article>
+      <div class="list-heading"><h2>Minha trilha de aprendizado</h2></div>
+      <div id="lista-estudos" class="item-list"></div>
+    </section>
+
+    <section class="page" id="perfil">
+      <div class="page-heading">
+        <p class="eyebrow">ESSE ESPAÇO É SEU</p>
+        <h1>Meu perfil 🙂</h1>
+        <p class="subheading">Conte um pouco sobre você.</p>
+      </div>
+      <article class="panel">
+        <form id="perfil-form" class="stack-form">
+          <label>Como podemos te chamar?
+            <input id="nome" type="text" placeholder="Seu nome" maxlength="80" required>
+          </label>
+          <label>Sua idade
+            <input id="idade" type="number" min="1" max="120" placeholder="Sua idade">
+          </label>
+          <label>O que você faz?
+            <input id="profissao" type="text" placeholder="Estudante, profissional..." maxlength="100">
+          </label>
+          <label>O que você quer conquistar?
+            <textarea id="objetivo" rows="3" placeholder="Seu principal objetivo..." maxlength="500"></textarea>
+          </label>
+          <button class="button button-primary" type="submit">Salvar meu perfil</button>
+          <p id="mensagem-perfil" class="success-message" role="status"></p>
+        </form>
+      </article>
+      <p class="privacy-hint">🔒 Suas informações ficam salvas neste navegador e dispositivo.</p>
+    </section>
+
+  </main>
+
+  <nav class="bottom-nav" aria-label="Menu principal">
+    <a href="#inicio" data-page="inicio" class="nav-link active"><span>⌂</span><small>Início</small></a>
+    <a href="#rotina" data-page="rotina" class="nav-link"><span>☀</span><small>Rotina</small></a>
+    <a href="#metas" data-page="metas" class="nav-link"><span>◎</span><small>Metas</small></a>
+    <a href="#dinheiro" data-page="dinheiro" class="nav-link"><span>＄</span><small>Dinheiro</small></a>
+    <a href="#perfil" data-page="perfil" class="nav-link"><span>☺</span><small>Perfil</small></a>
+  </nav>
+</body>
+</html>
